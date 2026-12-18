@@ -12,7 +12,7 @@ Each row is one recent public report of striped bass in or around San Francisco 
 
 ## Running list
 
-Right now the best fly bets are the Napa River, the Carquinez Strait and the East Bay flats. Fish have left the ocean beaches and are spread through the North Bay. Tide notes marked “report” come from the source; the rest is my general guidance for that kind of spot.
+Right now the best fly bets are the Napa River, the Carquinez Strait and the East Bay flats. Fish have left the ocean beaches and are spread through the North Bay. Tide notes marked “report” come from the source; the rest is my general guidance for that kind of spot. Weekly check on Dec 18 found no fly reports newer than Dec 7; Capt. Bryce Tedford’s Dec 4 Delta note says rain and wind slowed the bite, with water near 55 °F and falling.
 
 | Date | Spot | Location | Summary | Flies | Tide | Map | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
