@@ -12,7 +12,7 @@ Each row is one recent public report of striped bass in or around San Francisco 
 
 ## Running list
 
-Right now the best fly bets are the Napa River, the Carquinez Strait and the East Bay flats. Fish have left the ocean beaches and are spread through the North Bay. Tide notes marked “report” come from the source; the rest is my general guidance for that kind of spot. Weekly check on Dec 18 found no fly reports newer than Dec 7; Capt. Bryce Tedford’s Dec 4 Delta note says rain and wind slowed the bite, with water near 55 °F and falling.
+Right now the best fly bets are the Napa River, the Carquinez Strait and the East Bay flats. Fish have left the ocean beaches and are spread through the North Bay. Tide notes marked “report” come from the source; the rest is my general guidance for that kind of spot. Updated Dec 25: still no fly reports newer than Dec 7, and a big storm this weekend will stain San Pablo Bay and the Napa. After it, the Central Bay flats and Crissy Field are the likelier clean-water bets, with darker flies in stained water. Earlier, Capt. Bryce Tedford’s Dec 4 Delta note says rain and wind slowed the bite, with water near 55 °F and falling.
 
 | Date | Spot | Location | Summary | Flies | Tide | Map | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ Each spot was located from video frames run through Google image search, plus th
 
 ## Flies and tides for late December
 
-This week’s pattern is a morning high near sunrise and a big afternoon ebb, so the first two hours of the outgoing fall right in the morning low-light window.
+This week’s pattern is a small morning ebb that bottoms out near sunrise, then a strong flood to a midday high. The big ebb runs after dark. So the low-light window is the start of the flood, which pushes bait onto the flats and into the sloughs.
 
 **Flies named in recent reports**
 
@@ -57,19 +57,19 @@ This week’s pattern is a morning high near sunrise and a big afternoon ebb, so
 - 3/0 and 5/0 Charlie Bisharat Pole Dancer topwater (Delta, Napa shallows)
 - Line: intermediate or full sink depending on depth; the May report warned most fly anglers fish too high in the column
 
-**Golden Gate tides, Dec 18 to 24, 2026** (feet above MLLW, Pacific time, [NOAA station 9414290](https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=fishing_report&begin_date=20261218&end_date=20261224&datum=MLLW&station=9414290&time_zone=lst_ldt&units=english&interval=hilo&format=json)). Tides run later the farther you go up the bay; San Pablo Bay and the Napa River lag the Gate by roughly an hour or more. Sunrise is about 7:20 AM and sunset about 4:55 PM.
+**Golden Gate tides, Dec 25 to 31, 2026** (feet above MLLW, Pacific time, [NOAA station 9414290](https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=fishing_report&begin_date=20261225&end_date=20261231&datum=MLLW&station=9414290&time_zone=lst_ldt&units=english&interval=hilo&format=json)). Tides run later the farther you go up the bay; San Pablo Bay and the Napa River lag the Gate by roughly an hour or more. Sunrise is about 7:24 AM and sunset about 5:00 PM.
 
-| Day | Morning high | Afternoon low | Evening high |
+| Day | Morning low | Midday high | Evening low |
 | --- | --- | --- | --- |
-| Fri Dec 18 | 6:07 AM, 5.6 | 12:53 PM, 1.3 | 7:04 PM, 3.7 |
-| Sat Dec 19 | 6:45 AM, 6.0 | 1:43 PM, 0.5 | 8:30 PM, 3.9 |
-| Sun Dec 20 | 7:26 AM, 6.4 | 2:31 PM, -0.3 | 9:40 PM, 4.2 |
-| Mon Dec 21 | 8:09 AM, 6.7 | 3:18 PM, -0.9 | 10:39 PM, 4.6 |
-| Tue Dec 22 | 8:56 AM, 7.0 | 4:05 PM, -1.4 | 11:31 PM, 4.8 |
-| Wed Dec 23 | 9:46 AM, 7.2 | 4:53 PM, -1.7 | 12:19 AM Thu, 5.0 |
-| Thu Dec 24 | 10:37 AM, 7.2 | 5:42 PM, -1.8 | none |
+| Fri Dec 25 | 5:23 AM, 3.0 | 11:30 AM, 7.1 | 6:29 PM, -1.7 |
+| Sat Dec 26 | 6:21 AM, 2.8 | 12:24 PM, 6.7 | 7:17 PM, -1.4 |
+| Sun Dec 27 | 7:24 AM, 2.6 | 1:20 PM, 6.1 | 8:04 PM, -0.8 |
+| Mon Dec 28 | 8:34 AM, 2.4 | 2:20 PM, 5.4 | 8:51 PM, -0.2 |
+| Tue Dec 29 | 9:51 AM, 2.1 | 3:29 PM, 4.6 | 9:39 PM, 0.6 |
+| Wed Dec 30 | 11:09 AM, 1.6 | 4:53 PM, 4.0 | 10:31 PM, 1.3 |
+| Thu Dec 31 | 12:21 PM, 1.1 | 6:32 PM, 3.7 | 11:24 PM, 2.1 |
 
-The Dec 22 to 24 ebbs are very strong, over 8 ft of drop. Expect dirtier water and hard current in the strait; the flats and the Napa sloughs on the early ebb are the better fly bet those days. Saturday and Sunday line up best: a high near sunrise, then a moderate ebb through the morning.
+Dec 25 to 27 have the biggest swings, 7 to 9 ft from the midday high to the evening low, but that ebb runs after dark. Saturday and Sunday line up best for daylight: the flood starts right around sunrise. By Dec 29 to 31 the morning low slides past 10 AM, so the late-morning flood is the window. A small night high before dawn (about 5 ft) also falls each day.
 
 ## Open questions
 
